@@ -1,5 +1,6 @@
 import { Inter } from "next/font/google";
 import TheMain from "@/components/TheMain";
+import Unavailable from "@/components/Unavailable";
 import "../styles/globals.css";
 import { Metadata } from "next";
 import { Toaster } from "react-hot-toast";
@@ -84,8 +85,9 @@ export default function RootLayout({
       </head>
       <body>
       <Toaster position="top-right" reverseOrder={false} />
-        <TheMain>{children}</TheMain> 
-        {/* because we need TO use metadata */}
+        {/* Site down for inspection at the university's request — to restore, comment out <Unavailable /> and uncomment <TheMain> below */}
+        <Unavailable />
+        {/* <TheMain>{children}</TheMain> */}
       </body>
     </html>
   );
